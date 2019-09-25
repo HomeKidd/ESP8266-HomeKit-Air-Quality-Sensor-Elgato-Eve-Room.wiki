@@ -16,8 +16,8 @@ The Sensor that compatible with this project:</br>
 **Features:**
 * Indoor CO2
 * Indoor VOC density
-* Indoor Temperature
-* Indoor Humidity
+* ~~Indoor Temperature~~ (beta!)
+* ~~Indoor Humidity~~ (beta!)
 
 <a href="http://s.click.aliexpress.com/e/KJ7eKX6s">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ-CORE%20C.jpg" width="350">
