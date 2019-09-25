@@ -29,10 +29,10 @@ With esptool.py installed on your computer, you can easily flash your ESP8266 bo
 
 
 #### Mirror links: <br/>
-![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/HomeKidd/Homekit-WS2812B-controller?color=yellow&label=Latest%20Release)<br/>
-[rboot.bin](https://github.com/HomeKidd/)<br/>
-[blank_config.bin](https://github.com/HomeKidd/)<br/>
-[ledstrip.bin](https://github.com/HomeKidd/)<br/>
+![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor?color=yellow&label=Latest%20Release)<br/>
+[rboot.bin](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/releases/download/1.0.1/rboot.bin)<br/>
+[blank_config.bin](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/releases/download/1.0.1/blank_config.bin)<br/>
+[main.bin](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/releases/download/1.0.1/main.bin)<br/>
 <br/>
 <br/>
 
