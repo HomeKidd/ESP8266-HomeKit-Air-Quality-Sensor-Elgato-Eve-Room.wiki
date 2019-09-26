@@ -27,7 +27,7 @@ The sensor based on technology called [MEMS](https://en.wikipedia.org/wiki/Micro
 
 * The iAQ-Core sensor module is used to measure VOC levels and provide CO2 equivalent and TVOC equivalent predictions. The data is available via I2C bus. The sensor itself is protected by a plastic cap and a filter membrane,  which should NOT be removed and touched.
 
-* I2C bus `SDA` and `SCL` pins **must be** pulled up via 10K resistors according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! More about that in [Hardware](www.cccc.ccc)
+* I2C bus `SDA` and `SCL` pins **must be** pulled up via 10K resistors according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! More about that in [Hardware Setup](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/wiki/Hardware-setup)!
 
 * Other, cheaper sensors are on the market. One of these are _CCS811_ which comes from the same company that makes iAQ Core C. The CCS811 sensor wasn't that reliable, so i've decided to use iAQ Core C. This sensor works for me since 2016 and still reliable!
 
