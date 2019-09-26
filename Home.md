@@ -21,11 +21,15 @@ The Sensor that compatible with this project:</br>
 
 **Sensor properties:**
 
-The sensor using technology called [MEMS](https://en.wikipedia.org/wiki/Microelectromechanical_systems).
+The sensor based on technology called [MEMS](https://en.wikipedia.org/wiki/Microelectromechanical_systems) metal oxide sensor technology.
 
-* It takes about 5 minutes for the sensor to heat up. Until that HomeKit will show Air quality is `Unknown`, VOC density and CO2 values will be `0`! After heating up, values starts reading from minimum  - `CO2 450ppm and VOC 125mg/m3` - , the sensor needs a little more time. So _it takes about 10 minutes for the sensor to work properly!_
+* It takes about **5 minutes** for the sensor to heat up. Until that HomeKit will show Air quality is `Unknown`, VOC density and CO2 values will be `0`! First functional reading after start up appears in at least 5 minutes. So __ keep in mind that it takes about 5 to 10 minutes for the sensor to work properly!__
 
-* Other, cheaper sensors are on the market. One of these are comes from the same company that makes iAQ Core C. The company's other sensor wasn't that reliable, so i've decided to use this one. This sensor works for me since 2016 and still reliable!
+* The iAQ-Core sensor module is used to measure VOC levels and provide CO2 equivalent and TVOC equivalent predictions. The data is available via I2C bus. The sensor itself is protected by a plastic cap and a filter membrane,  which should NOT be removed and touched.
+
+* I2C bus `SDA` and `SCL` pins **must be** pulled up via 10K resistors according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! More about that in [Hardware](www.cccc.ccc)
+
+* Other, cheaper sensors are on the market. One of these are _CCS811_ which comes from the same company that makes iAQ Core C. The CCS811 sensor wasn't that reliable, so i've decided to use iAQ Core C. This sensor works for me since 2016 and still reliable!
 
 <a href="http://s.click.aliexpress.com/e/KJ7eKX6s">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ-CORE%20C.jpg" width="350">
