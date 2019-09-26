@@ -40,7 +40,8 @@
 |  Serial   |  2.54mm 4P header   | (optional)   |
 |  H1   |  5V power   | old microUSB female cable   |
 
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/Képernyőfotó%202019-09-26%20-%2015.02.37.png" width="350">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_front.jpg" width="350">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_back.jpg" width="350">
 
 ------
 
