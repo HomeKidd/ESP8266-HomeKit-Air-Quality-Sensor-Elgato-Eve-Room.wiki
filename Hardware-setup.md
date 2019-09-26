@@ -16,5 +16,8 @@
 
 ### Schematic
 
-
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ_schematic.png" width="650">
+
+### PCB design
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/iaq_pcb.png" width="650">
