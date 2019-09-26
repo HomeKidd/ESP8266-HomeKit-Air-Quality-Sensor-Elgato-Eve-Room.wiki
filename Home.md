@@ -31,12 +31,14 @@ The sensor based on technology called [MEMS](https://en.wikipedia.org/wiki/Micro
 * I2C bus `SDA` and `SCL` pins **must be** pulled up via 10K resistors according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! More about that in [Hardware Setup](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/wiki/Hardware-setup)!
 
 * The Air Quality Index calculating is implemented from Elgato EVE Room which using the same iAQ Core sensor for indoor air quality monitoring, so i've used this as reference to calculate IAQ index! </br></br>
-From 450ppm to 700ppm HomeKit shows that air quality is `Excellent` </br>
-From 700ppm to 1100ppm `Good` </br>
-From 1100ppm to 1600ppm `Moderate` </br>
-From 1600ppm to 2100ppm ???? </br>
-Above 2100ppm air quality is `Poor`</br>
-Under 450ppm is `Unknown`</br>
+
+
+*   _From 450ppm to 700ppm HomeKit shows that air quality is `Excellent` </br>_
+*   _From 700ppm to 1100ppm `Good` </br>_
+*   _From 1100ppm to 1600ppm `Fair` </br>_
+*   _From 1600ppm to 2100ppm `Inferior` </br>_
+*   _Above 2100ppm air quality is `Poor` </br>_
+*   _Under 450ppm is `Unknown`_ </br> 
 
 * Other, cheaper sensors are on the market. One of these are _CCS811_ which comes from the same company that makes iAQ Core C. The CCS811 sensor wasn't that reliable, so i've decided to use iAQ Core C. This sensor works for me since 2016 and still reliable!
 
