@@ -1,5 +1,13 @@
 # Hardware setup
 
+### List of parts
+
+[USB TTL adapter](http://s.click.aliexpress.com/e/D43l1Z3w)<br/>
+[NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
+[AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s)<br/>
+[DHT22 or AM2302](http://s.click.aliexpress.com/e/bfv69KpK)<br/>
+[Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/><br/>
+
 ### Connections 
 
 * The sensor using I2C bus, `SDA` and `SCL` pins **must be** pulled up via 10K resistors from 3.3V according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! See schematic below!
@@ -41,7 +49,7 @@ I've designed a simple PCB for a 3D printable case. The design isn't the smalles
 |  C4   |  100nF   |  SMD 0805   |
 |  C5   | 100nF   |  SMD 0805   |
 |  D1   | SS14   |  SOD123   |
-|  IC1   |  AMS1117-3.3   |  SOT223   |
+|  U1   |  AMS1117-3.3   |  SOT223   |
 |  Reset   |  Tactile 90 degree button   |  SMD 3x6x3.5mm   |
 |  Serial   |  2.54mm 4P header   | (optional)   |
 |  H1   |  5V power   | old microUSB female cable   |
