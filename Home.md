@@ -10,7 +10,7 @@
 
 ## Basic information
 
-This project is based on ESP8266 modul, a cheap [DHT22](http://s.click.aliexpress.com/e/bfv69KpK) sensor and a [CO2 and VOC sensor](http://s.click.aliexpress.com/e/KJ7eKX6s) that can be found on AliExpress! The sensor is the same that Elgato EVE has for indoor air quality monitoring!
+This project is based on ESP8266 modul, a cheap [DHT22](http://s.click.aliexpress.com/e/bfv69KpK) sensor and a [CO2 and VOC sensor](http://s.click.aliexpress.com/e/KJ7eKX6s) that can be found on AliExpress! **The sensor is the same that Elgato EVE Room has for indoor air quality monitoring!**
 The Sensor that compatible with this project:</br>
 
 **Features:**
@@ -18,6 +18,14 @@ The Sensor that compatible with this project:</br>
 * Indoor VOC density
 * ~~Indoor Temperature~~ (beta!)
 * ~~Indoor Humidity~~ (beta!)
+
+**Sensor properties:**
+
+The sensor using technology called [MEMS](https://en.wikipedia.org/wiki/Microelectromechanical_systems).
+
+* It takes about 5 minutes for the sensor to heat up. Until that HomeKit will show Air quality is `Unknown`, VOC density and CO2 values will be `0`! After heating up, values starts reading from minimum  - `CO2 450ppm and VOC 125mg/m3` - , the sensor needs a little more time. So _it takes about 10 minutes for the sensor to work properly!_
+
+* Other, cheaper sensors are on the market. One of these are comes from the same company that makes iAQ Core C. The company's other sensor wasn't that reliable, so i've decided to use this one. This sensor works for me since 2016 and still reliable!
 
 <a href="http://s.click.aliexpress.com/e/KJ7eKX6s">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ-CORE%20C.jpg" width="350">
