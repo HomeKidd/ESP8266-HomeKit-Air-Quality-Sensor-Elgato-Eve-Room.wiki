@@ -11,7 +11,7 @@
 ## Basic information
 
 This project is based on ESP8266 modul, a cheap [DHT22](http://s.click.aliexpress.com/e/bfv69KpK) sensor and a [CO2 and VOC sensor](http://s.click.aliexpress.com/e/KJ7eKX6s) that can be found on AliExpress! **The sensor is the same that Elgato EVE Room has for indoor air quality monitoring!**
-The Sensor that compatible with this project:</br>
+</br>
 
 **Features:**
 * Indoor Air Quality Index
@@ -24,7 +24,7 @@ The Sensor that compatible with this project:</br>
 
 The sensor based on technology called [MEMS](https://en.wikipedia.org/wiki/Microelectromechanical_systems) metal oxide sensor technology.
 
-* It takes about **5 minutes** for the sensor to heat up. Until that HomeKit will show Air quality is `Unknown`, VOC density and CO2 values will be `0`! First functional reading after start up appears in at least 5 minutes. So __ keep in mind that it takes about 5 to 10 minutes for the sensor to work properly!__
+* It takes about **5 minutes** for the sensor to heat up. Until that HomeKit will show Air quality is `Unknown`, VOC density and CO2 values will be `0`! First functional reading after start up appears in at least 5 minutes. So **keep in mind that it takes about 5 to 10 minutes for the sensor to work properly!**
 
 * The iAQ-Core sensor module is used to measure VOC levels and provide CO2 equivalent and TVOC equivalent predictions. The data is available via I2C bus. The sensor itself is protected by a plastic cap and a filter membrane,  which should NOT be removed and touched.
 
