@@ -13,6 +13,7 @@
 This project is based on ESP8266 modul, a cheap [DHT22](http://s.click.aliexpress.com/e/bfv69KpK) sensor and a [CO2 and VOC sensor](http://s.click.aliexpress.com/e/KJ7eKX6s) that can be found on AliExpress! **The sensor is the same that Elgato EVE Room has for indoor air quality monitoring!**
 </br>
 
+
 **Features:**
 * Indoor Air Quality Index
 * Indoor CO2
@@ -42,9 +43,6 @@ The sensor based on technology called [MEMS](https://en.wikipedia.org/wiki/Micro
 
 * Other, cheaper sensors are on the market. One of these are _CCS811_ which comes from the same company that makes iAQ Core C. The CCS811 sensor wasn't that reliable, so i've decided to use iAQ Core C. This sensor works for me since 2016 and still reliable!
 
-<a href="http://s.click.aliexpress.com/e/KJ7eKX6s">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ-CORE%20C.jpg" width="350">
-</a> </br></br>
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/Image_1.png" width="550"/> </br></br>
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/Image_2.png" width="550"/> </br></br>
