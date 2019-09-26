@@ -8,9 +8,13 @@
 
 * This sensor also has an option for resetting to factory default. Long pressing for 10 seconds a button connected to `GPIO0 and GND` will reset the sensor!
 
+* DHT22 sensor's data pin is connected to `GPIO12 (Wemos D6)` via 4.7K pullup resistor from 3.3V!
+
 <a href="http://s.click.aliexpress.com/e/KJ7eKX6s">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ-CORE%20C.jpg" width="350">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ-CORE%20C.jpg" width="250">
 </a> </br></br>
 
 ### Schematic
 
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ_schematic.png" width="650">
