@@ -16,8 +16,30 @@
 
 ### Schematic
 
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ_schematic.png" width="650">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ_schematic.png" width="650"> </br></br>
 
 ### PCB design
 
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/iaq_pcb.png" width="650">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/iaq_pcb.png" width="650"></br>
+
+|  Prefix |     Value     |    Package    |
+|  -------------  |  -------------  |  -------------  |
+|  R1  |  10K Ω   |  SMD 0805   |
+|  R2   |  10K Ω   |  SMD 0805   |
+|  R3   |  4.7K Ω   |  SMD 0805   |
+| R4   |  10K Ω   |  SMD 0805   |
+| R5   |  10K Ω   |  SMD 0805   |
+|  C1   | 100nF   |  SMD 0805   |
+|  C2   |  10uF   |  SMD 0805   |
+|  C3   |  10uF   |  SMD 0805   |
+|  C4   |  100nF   |  SMD 0805   |
+|  C5   | 100nF   |  SMD 0805   |
+|  IC1   |  AMS1117-3.3   |  SOT223   |
+|  Reset   |  Tactile 90 degree button   |  SMD 3x6x3.5mm   |
+|  Serial   |  2.54mm 4P header   | (optional)   |
+|  H1   |  5V power   | old microUSB female cable   |
+
+
+------
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
