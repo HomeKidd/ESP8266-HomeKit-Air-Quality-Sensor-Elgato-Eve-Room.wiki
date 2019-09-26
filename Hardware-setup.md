@@ -34,6 +34,7 @@
 |  C3   |  10uF   |  SMD 0805   |
 |  C4   |  100nF   |  SMD 0805   |
 |  C5   | 100nF   |  SMD 0805   |
+|  D1   | SS14   |  SOD123   |
 |  IC1   |  AMS1117-3.3   |  SOT223   |
 |  Reset   |  Tactile 90 degree button   |  SMD 3x6x3.5mm   |
 |  Serial   |  2.54mm 4P header   | (optional)   |
