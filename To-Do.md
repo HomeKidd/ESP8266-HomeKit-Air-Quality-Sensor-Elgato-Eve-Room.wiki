@@ -1,6 +1,7 @@
 # To Do List
 
-* Add support for temperature and humidity measurement (DHT22 sensor)
+* ~~Add support for temperature and humidity measurement (DHT22 sensor)~~
+* ~~Add support for `Sensor Fault` detection within HomeKit~~
 * Add OTA support for Over-The-Air updates!
 * ~~Design a custom PCB~~
 * Design a custom, 3D printable housing 🤓👨‍🔧
