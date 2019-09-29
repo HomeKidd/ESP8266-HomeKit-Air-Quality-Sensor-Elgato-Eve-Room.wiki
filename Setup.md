@@ -26,7 +26,7 @@ Also You can scan this HomeKit QR code:
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/airquality_qrcode.png" width="250"> <br/>
 
 
-_**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured). After successful pairing the LED strip will flashing white 3 times!_
+_**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured)_
  <br/> 
 
 ### Sensor Fault Detection
