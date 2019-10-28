@@ -11,6 +11,7 @@
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
+[SS14 diode](http://s.click.aliexpress.com/e/Mi1dYwiy)<br/>
 [SMD button](http://s.click.aliexpress.com/e/D7USits8)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 
