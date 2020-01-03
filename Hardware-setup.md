@@ -8,7 +8,18 @@
 [DHT22 or AM2302](http://s.click.aliexpress.com/e/bfv69KpK)<br/>
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/><br/>
 
-### Connections 
+### Connections for v2.x.x
+
+* The iAQ sensor using I2C bus, `SDA` and `SCL` pins **must be** pulled up via 10K resistors from 3.3V according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! See schematic below!
+
+* I2C bus pins for IAQ sensor on ESP12E/F boards are `GPIO5 - SCL` and `GPIO4 - SDA`. If you are using Wemos D1 mini, I2C pins are `SCL - D1` and `SDA - D2`!
+
+* I2C bus pins for SHT3X sensor **and** OLED screen on ESP12E/F boards are `GPIO14 - SCL` and `GPIO13 - SDA`. If you are using Wemos D1 mini, I2C pins are `SCL - D5` and `SDA - D7`!
+
+* This sensor also has an option for resetting to factory default. Long pressing for 10 seconds a button connected to `GPIO0 and GND` will reset the sensor!
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor-Elgato-Eve-Room/raw/master/images/v200_wiring.png" width="650"> </br></br>
+### Connections for v1.x.x
 
 * The sensor using I2C bus, `SDA` and `SCL` pins **must be** pulled up via 10K resistors from 3.3V according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! See schematic below!
 
