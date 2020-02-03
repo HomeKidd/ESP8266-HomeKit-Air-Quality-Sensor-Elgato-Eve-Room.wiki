@@ -9,13 +9,16 @@ New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s)<br/>
-[DHT22 or AM2302](http://s.click.aliexpress.com/e/bfv69KpK)<br/>
+[SHT3X sensors](http://s.click.aliexpress.com/e/qAfJeXuk)<br/>
+[1.3” OLED display](http://s.click.aliexpress.com/e/ecIWJxcM)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
-[SS14 diode](http://s.click.aliexpress.com/e/Mi1dYwiy)<br/>
-[SMD button](http://s.click.aliexpress.com/e/D7USits8)<br/>
+[4.5x4.5 button](http://s.click.aliexpress.com/e/_sf0SIO)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
+[microUSB 5.9mm 5P](http://s.click.aliexpress.com/e/_rxdiYi)<br/>
+[2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
+
 
 **You can download the PCB Gerber files from [here](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ_PCB_v1.0_20190926153259.zip).**
 
@@ -34,9 +37,12 @@ New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ
 |  C3   |  10uF   |  SMD 0805   |
 |  C4   |  100nF   |  SMD 0805   |
 |  U1   |  AMS1117-3.3   |  SOT223   |
-|  Reset   |  Tactile 90 degree button   |  SMD 3x6x3.5mm   |
+|  S2   |  AMS iAQ Core C   |  -  |
+|  -   |  SSD1306 OLED   |  1.3" I2C bus 128x64px  |
+|  Reset   |  90 degree Tactile Button   |  4.5x4.5x7mm |
 |  Serial   |  2.54mm 4P header   | (optional)   |
-|  H1   |  5V power   | old microUSB female cable   |
+|  USB   |  microUSB female connector  | microUSB-5P-5.9-M   |
+|  -   |  SHT3X connector  | 90 degree 4P 2.54mm header   |
 
 ## Parts needed for PCB v1.x.x
 
