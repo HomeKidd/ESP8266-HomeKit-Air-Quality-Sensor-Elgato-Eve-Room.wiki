@@ -3,7 +3,42 @@
 
 ## ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link! 10pcs for 2$ only** ❗️❗️❗️
 
-## Parts needed for PCB
+## v2.x.x PCB
+
+New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ-Core C air quality sensor and all the necessary parts. The PCB has 48x48mm dimensions and an USB connection for power.
+
+[ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
+[AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s)<br/>
+[DHT22 or AM2302](http://s.click.aliexpress.com/e/bfv69KpK)<br/>
+[SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
+[SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
+[AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
+[SS14 diode](http://s.click.aliexpress.com/e/Mi1dYwiy)<br/>
+[SMD button](http://s.click.aliexpress.com/e/D7USits8)<br/>
+[2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
+
+**You can download the PCB Gerber files from [here](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ_PCB_v1.0_20190926153259.zip).**
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_front.png" width="350">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_back.png" width="350">
+
+
+|  Prefix |     Value     |    Package    |
+|  -------------  |  -------------  |  -------------  |
+|  R1  |  10K Ω   |  SMD 0805   |
+|  R2   |  10K Ω   |  SMD 0805   |
+|  R3   |  4.7K Ω   |  SMD 0805   |
+| R4   |  4.7K Ω   |  SMD 0805   |
+|  C1   | 100nF   |  SMD 0805   |
+|  C2   |  10uF   |  SMD 0805   |
+|  C3   |  10uF   |  SMD 0805   |
+|  C4   |  100nF   |  SMD 0805   |
+|  U1   |  AMS1117-3.3   |  SOT223   |
+|  Reset   |  Tactile 90 degree button   |  SMD 3x6x3.5mm   |
+|  Serial   |  2.54mm 4P header   | (optional)   |
+|  H1   |  5V power   | old microUSB female cable   |
+
+## Parts needed for PCB v1.x.x
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s)<br/>
