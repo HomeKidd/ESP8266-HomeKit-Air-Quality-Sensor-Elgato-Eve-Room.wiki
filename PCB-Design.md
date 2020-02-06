@@ -10,7 +10,7 @@ New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s)<br/>
 [SHT3X sensors](http://s.click.aliexpress.com/e/qAfJeXuk)<br/>
-[1.3” OLED display](http://s.click.aliexpress.com/e/ecIWJxcM)<br/>
+[1.3” SSD1306 OLED display](http://s.click.aliexpress.com/e/_sq6JHh)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
