@@ -10,7 +10,7 @@
 
 ### Connections for v2.x.x
 
-* The iAQ sensor using I2C bus, `SDA` and `SCL` pins **must be** pulled up via 10K resistors from 3.3V according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! See schematic below!
+* The iAQ sensor using I2C bus, `SDA` and `SCL` pins **must be** pulled up via 4.7K (or 10K) resistors from 3.3V according to iAQ Core C's [datasheet](https://ams.com/documents/20143/36005/iAQ-core_DS000334_1-00.pdf)! See schematic below!
 
 * I2C bus pins for IAQ sensor on ESP12E/F boards are `GPIO5 - SCL` and `GPIO4 - SDA`. If you are using Wemos D1 mini, I2C pins are `SCL - D1` and `SDA - D2`!
 
