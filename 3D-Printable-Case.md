@@ -4,7 +4,7 @@
 
 ![](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor-Elgato-Eve-Room/raw/master/images/HomeKid_Room_3D_buttom.png)
 ![](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor-Elgato-Eve-Room/raw/master/images/HomeKid_Room_3D_top.png)
-![](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor-Elgato-Eve-Room/raw/master/images/HomeKid_Room_3D_split.png)
+![](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor-Elgato-Eve-Room/raw/master/images/HomeKid_Room_split.png)
 
 **If You don't have a 3D Printer yet You can find really good Printers for under 200$!**
 
