@@ -5,6 +5,8 @@
 
 <a href="https://s.click.aliexpress.com/e/_sgSZGX?bz=725*90" target="_parent"><img width="725" height="90" src="//ae01.alicdn.com/kf/H1e303fdae72d4e4e9e7eafdcc327314ci.png"/></a>
 
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
 ## v2.x.x PCB
 
 New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ-Core C air quality sensor and all the necessary parts. The PCB has 48x48mm dimensions and an USB connection for power.
