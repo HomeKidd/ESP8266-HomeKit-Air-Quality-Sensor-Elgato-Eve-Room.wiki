@@ -3,9 +3,16 @@
 
 ## ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link! 10pcs for 2$ only** ❗️❗️❗️
 
-<a href="https://s.click.aliexpress.com/e/_sgSZGX?bz=725*90" target="_parent"><img width="725" height="90" src="//ae01.alicdn.com/kf/H1e303fdae72d4e4e9e7eafdcc327314ci.png"/></a>
 
+## Tools
+
+Since these projects are involve some **soldering** I highly recommend to buy a soldering iron before starting assemble it! Personally I'm using a [10$ one](https://s.click.aliexpress.com/e/_dYdgx8W) from Aliexpress, but since I have to solder SMD parts for the PCBs I've ordered a Soldering station like in the picture 😄 
+[Soldering Iron](https://s.click.aliexpress.com/e/_dYdgx8W)<br/>
+[Soldering Station 1](https://s.click.aliexpress.com/e/_dXBqt1n)<br/>
+[Soldering Station 2](https://s.click.aliexpress.com/e/_dVWOGmN)<br/>
 [Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/H4c054335da7d4a5a8981a0c703e1d062l.jpg_350x350.jpg)
 
 ## v2.x.x PCB
 
