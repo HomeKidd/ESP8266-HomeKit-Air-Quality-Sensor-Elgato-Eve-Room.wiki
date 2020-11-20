@@ -36,11 +36,15 @@ I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the D
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/fault.PNG" width="350"/> </br></br>
 
 
+# Display Type
+
+A lot of people reported errors, weird text/images with the "correct" SSD1306 display, so i've dig deeper into the problem: Chinese stores are selling SH1106 as SSD1306 OLED displays, they look similar but the driver is not the same! Now both SSD1306 and SH1106 screens are supported. 
+If you experiencing any weird text/image issues now you can **triple press the button to change between SSD1306 and SH1106 display types**, the ESP8266 will save the config and reboot with the correct setup and your display should work 😄 **Default display type is SSD1306!** 
 
 # Reset
 
 ### Resetting device to factory defaults <br/> 
-The code has a Reset function in case of something goes wrong. Wait about 5 seconds to allow device to boot completely, and then **long press the button for at least 10sec!** <br/>
+The code has a Reset function in case of something goes wrong. Wait about 5 seconds to allow device to boot completely, and then **long press the button for at least 10sec! For preventing accidental resetting after 30 seconds from boot the reset function is disabled! You need to reboot the device and long press within 30 seconds from boot!** <br/>
 
 _**Note:** Single pressing the same button will toggle the LED strip ON or OFF_
  <br/><br/>
