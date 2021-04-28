@@ -25,71 +25,39 @@ New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ
 [1.3” 128x64 SSD1306 OLED display](https://s.click.aliexpress.com/e/_d7Bj0V3)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
+[0603 Resistor array](https://s.click.aliexpress.com/e/_AKC0rJ)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
 [4.5x4.5 button](http://s.click.aliexpress.com/e/_sf0SIO)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
-[microUSB 5.9mm 5P](http://s.click.aliexpress.com/e/_rxdiYi)<br/>
+[USB Type-C 6P](https://s.click.aliexpress.com/e/_A0JKIa)<br/>
 [2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
 
 
-**You can download the PCB Gerber files from [here](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor-Elgato-Eve-Room/raw/master/images/HomeKid_AirQuality_v1.0.4.zip).**
+**[You can order the PCB from PCBWay!](https://www.pcbway.com/project/shareproject/Eve_Room_Apple_HomeKit_Temperature_Humidity_Air_Quality_Sensor_USB_Type_C.html)**
 
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_front.png" width="350">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_back.png" width="350">
+<img border="0" alt="" src="https://pcbwayfile.s3-us-west-2.amazonaws.com/project/21/04/28/1632069515735.png" width="350">
+<img border="0" alt="" src="https://pcbwayfile.s3-us-west-2.amazonaws.com/project/21/04/28/1632073412580.png" width="350">
 
 
 |  Prefix |     Value     |    Package    |
 |  -------------  |  -------------  |  -------------  |
-|  R1  |  10K Ω   |  SMD 0805   |
-|  R2   |  10K Ω   |  SMD 0805   |
-|  R3   |  4.7K Ω   |  SMD 0805   |
-| R4   |  4.7K Ω   |  SMD 0805   |
-|  C1   | 100nF   |  SMD 0805   |
-|  C2   |  10uF   |  SMD 0805   |
-|  C3   |  10uF   |  SMD 0805   |
-|  C4   |  100nF   |  SMD 0805   |
+|  R1, R5  |  10K Ω   |  SMD 0805   |
+|  R2, R3   |  5.1K Ω   |  SMD 0805   |
+|  R4   |  220K Ω   |  SMD 0805   |
+| RN1   | 10K Ω   |  SMD array 0603-8P   |
+|  C1, C3   | 100nF   |  SMD 0805   |
+|  C2, C4   |  10uF   |  SMD 0805   |
 |  U1   |  AMS1117-3.3   |  SOT223   |
 |  S2   |  AMS iAQ Core C   |  -  |
 |  -   |  SSD1306 OLED   |  1.3" I2C bus 128x64px  |
-|  Reset   |  90 degree Tactile Button   |  4.5x4.5x7mm |
+|  SW1   |  90 degree Tactile Button   |  4.5x4.5x7mm |
 |  Serial   |  2.54mm 4P header   | (optional)   |
-|  USB   |  microUSB female connector  | microUSB-5P-5.9-M   |
+|  USB   |  USB Type-C female connector  | USB Type-C 6P   |
 |  -   |  SHT3X connector  | 90 degree 4P 2.54mm header   |
 
 ## Parts needed for PCB v1.x.x
 
-[ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
-[AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s)<br/>
-[DHT22 or AM2302](http://s.click.aliexpress.com/e/bfv69KpK)<br/>
-[SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
-[SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
-[AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
-[SS14 diode](http://s.click.aliexpress.com/e/Mi1dYwiy)<br/>
-[SMD button](http://s.click.aliexpress.com/e/D7USits8)<br/>
-[2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
-
-I've designed a simple PCB for a 3D printable case. The design isn't the smallest one, but for reason: ESP8266 may heat up enough for distracting the DHT22's temperature measurement! 
-
-**You can download the PCB Gerber files from [here](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ_PCB_v1.0_20190926153259.zip).**
-
-
-|  Prefix |     Value     |    Package    |
-|  -------------  |  -------------  |  -------------  |
-|  R1  |  10K Ω   |  SMD 0805   |
-|  R2   |  10K Ω   |  SMD 0805   |
-|  R3   |  4.7K Ω   |  SMD 0805   |
-| R4   |  10K Ω   |  SMD 0805   |
-| R5   |  10K Ω   |  SMD 0805   |
-|  C1   | 100nF   |  SMD 0805   |
-|  C2   |  10uF   |  SMD 0805   |
-|  C3   |  10uF   |  SMD 0805   |
-|  C4   |  100nF   |  SMD 0805   |
-|  C5   | 100nF   |  SMD 0805   |
-|  D1   | SS14   |  SOD123   |
-|  U1   |  AMS1117-3.3   |  SOT223   |
-|  Reset   |  Tactile 90 degree button   |  SMD 3x6x3.5mm   |
-|  Serial   |  2.54mm 4P header   | (optional)   |
-|  H1   |  5V power   | old microUSB female cable   |
+  **PCB version 1.x.x no longer supported!**
 
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/iaq_pcb.png" width="500"></br>
 
