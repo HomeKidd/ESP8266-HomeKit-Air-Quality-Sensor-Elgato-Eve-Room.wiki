@@ -17,7 +17,8 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 
 ## v2.x.x PCB
 
-New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ-Core C air quality sensor and all the necessary parts. The PCB has 48x48mm dimensions and an USB connection for power.
+New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ-Core C air quality sensor and all the necessary parts. The PCB has 48x48mm dimensions and an USB Type-C connection for power. **[You can order the PCB from PCBWay!](https://www.pcbway.com/project/shareproject/Eve_Room_Apple_HomeKit_Temperature_Humidity_Air_Quality_Sensor_USB_Type_C.html)**
+
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s)<br/>
@@ -31,9 +32,6 @@ New version on PCB has connectors for SSD1306 OLED screen, SHT3X sensor, AMS IAQ
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 [USB Type-C 6P](https://s.click.aliexpress.com/e/_A0JKIa)<br/>
 [2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
-
-
-**[You can order the PCB from PCBWay!](https://www.pcbway.com/project/shareproject/Eve_Room_Apple_HomeKit_Temperature_Humidity_Air_Quality_Sensor_USB_Type_C.html)**
 
 <img border="0" alt="" src="https://pcbwayfile.s3-us-west-2.amazonaws.com/project/21/04/28/1632069515735.png" width="350">
 <img border="0" alt="" src="https://pcbwayfile.s3-us-west-2.amazonaws.com/project/21/04/28/1632073412580.png" width="350">
